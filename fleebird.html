@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robo Flee Bird - Smart Power Line Safety</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body class="font-poppins bg-gradient-to-b from-gray-50 to-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative text-white py-20 overflow-hidden">
+    <!-- Blurred background image -->
+    <div 
+        class="absolute inset-0 bg-cover bg-center filter blur-1xl scale-110" 
+        style="background-image: url('robofleebird.png');">
+    </div>
+
+    <!-- Dark overlay to improve text visibility -->
+    <div class="absolute inset-0 bg-gradient-to-r from-orange-900/70 to-red-700/70"></div>
+
+    <!-- Main content -->
+    <div class="relative container mx-auto px-4 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 mb-12 md:mb-0">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Robo Flee Bird</h1>
+            <h2 class="text-xl md:text-2xl font-medium mb-8">The Smart Solution for Power Line Safety</h2>
+            <p class="text-blue-100 mb-8 max-w-lg">An eco-friendly robot that deters birds from power lines using smart motion, sound, and laser systems.</p>
+            <a href="https://youtu.be/ykcPOUOG1mo?si=W5fqqLoAI6LeLL2G" target="_blank" class="inline-flex items-center bg-red-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-full transition transform hover:-translate-y-1">
+                <i data-feather="play" class="mr-2"></i> Watch Demo Video
+            </a>
+        </div>
+
+        <div class="md:w-1/2 relative">
+                <video 
+                    src="roboticfleebird.mp4" 
+                    controls 
+                    autoplay 
+                    muted 
+                    loop 
+                    class="rounded-xl shadow-2xl w-full max-w-lg mx-auto relative z-10">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-blue-600 rounded-full opacity-20 blur-3xl"></div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Project Description -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Smart Power Line Protection</h2>
+                <div class="w-24 h-1 bg-blue-500 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">An automated, solar-powered deterrent robot designed to prevent birds from perching or nesting on power lines, reducing outages and maintenance costs while being completely eco-friendly and non-harmful.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="sun" class="text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Solar Powered</h3>
+                    <p class="text-gray-600">Sustainable energy solution with battery backup for continuous operation.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="cpu" class="text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Autonomous</h3>
+                    <p class="text-gray-600">Self-operating system with smart detection and movement capabilities.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="feather" class="text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Bird Friendly</h3>
+                    <p class="text-gray-600">Non-harmful deterrent methods that protect both birds and infrastructure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">How Robo Flee Bird Works</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl font-bold text-blue-500 mb-4">1</div>
+                    <h3 class="text-xl font-semibold mb-2">Bird Detection</h3>
+                    <p class="text-gray-600">Advanced motion and ultrasonic sensors detect bird presence on power lines.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl font-bold text-blue-500 mb-4">2</div>
+                    <h3 class="text-xl font-semibold mb-2">Activation</h3>
+                    <p class="text-gray-600">Laser and sound deterrents trigger to safely encourage birds to leave.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl font-bold text-blue-500 mb-4">3</div>
+                    <h3 class="text-xl font-semibold mb-2">Cable Movement</h3>
+                    <p class="text-gray-600">Robot moves along the line to cover the area and prevent re-perching.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl font-bold text-blue-500 mb-4">4</div>
+                    <h3 class="text-xl font-semibold mb-2">Solar Recharge</h3>
+                    <p class="text-gray-600">Returns to charging station or enters standby mode when not active.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">Meet The Developers</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition">
+                    <img src="murka.jpg" alt="Denmark N. Catolico" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Ronabeth C. Huesca</h3>
+                    <p class="text-blue-500 mb-4">Hipster</p>
+                    <p class="text-gray-600">Responsible for 
+                                            checking the product 
+                                            to ensure it works 
+                                            properly. He tests its 
+                                            features, identifies 
+                                            any problems, and helps 
+                                            make the system easy and 
+                                            reliable to use.
+                                          </p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition">
+                    <img src="lalang.jpg"  class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Francis John Langrio</h3>
+                    <p class="text-blue-500 mb-4">Hipster</p>
+                    <p class="text-gray-600">Responsible for
+                                              the product's look
+                                              and design,
+                                              choosing colors,
+                                              layout, and style to
+                                              make it attractive,
+                                              simple, and easy
+                                              to understand.
+                                              </p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition">
+                    <img src="falir.jpg" alt="Eden Joy B. Faller" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Eden Joy B. Faller</h3>
+                    <p class="text-blue-500 mb-4">Hustler</p>
+                    <p class="text-gray-600">In charge of
+                                            organizing project
+                                            materials and
+                                            documents. She
+                                            prepares reports
+                                            and presentations,
+                                            ensuring
+                                            everything is
+                                            complete, clear,
+                                            and ready for
+                                            defense.
+                                            </p>
+                </div>
+               <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition">
+                    <img src="denz.jpg.jpg" alt="Eden Joy B. Faller" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Denmark N. Catolico</h3>
+                    <p class="text-blue-500 mb-4">Hacker</p>
+                    <p class="text-gray-600"> Responsible for
+                                              developing the
+                                              system and
+                                              website. He
+                                              designs digital
+                                              content, checks
+                                              functions, and
+                                              ensures the
+                                              project runs
+                                              smoothly and is
+                                              well-presented."  
+                                              </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-2">What is Robo Flee Bird?</h3>
+                    <p class="text-gray-600">Robo Flee Bird is an autonomous robot designed to safely deter birds from power lines using non-harmful methods like gentle movement, sound frequencies, and laser pointers.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-2">How does it deter birds safely?</h3>
+                    <p class="text-gray-600">It uses a combination of movement along the line, ultrasonic frequencies that birds find uncomfortable, and harmless laser patterns that encourage them to relocate without causing harm.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-2">Is it safe for power lines?</h3>
+                    <p class="text-gray-600">Yes, the robot is designed with lightweight materials and secure attachment mechanisms that won't damage power lines or interfere with electrical currents.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-2">Can it operate on solar power alone?</h3>
+                    <p class="text-gray-600">The robot is primarily solar-powered with battery backup for continuous operation during low-light conditions or at night.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-2">How can companies purchase or test it?</h3>
+                    <p class="text-gray-600">Please contact us through our website or email to discuss pilot programs and purchasing options for your power infrastructure needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-yellow-900 text-white py-10 mt-20">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- About -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3">Robo Flee Bird</h3>
+                <p class="text-blue-100 text-sm leading-relaxed">
+                    An eco-friendly autonomous robot that protects both birds and power lines through smart deterrent systems powered by solar energy.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-blue-100 text-sm">
+                    <li><a href="#hero" class="hover:text-blue-400 transition">Home</a></li>
+                    <li><a href="#about" class="hover:text-blue-400 transition">About</a></li>
+                    <li><a href="#how" class="hover:text-blue-400 transition">How It Works</a></li>
+                    <li><a href="#team" class="hover:text-blue-400 transition">Developers</a></li>
+                    <li><a href="#faq" class="hover:text-blue-400 transition">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact / Social -->
+            <div>
+                <h3 class="text-xl font-semibold mb-3">Connect With Us</h3>
+                <p class="text-blue-100 text-sm mb-4">Follow us for updates and innovations.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-blue-400" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                    <a href="#" class="hover:text-blue-400" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                    <a href="#" class="hover:text-blue-400" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                    <a href="mailto:info@robofleebird.com" class="hover:text-blue-400" aria-label="Email"><i data-feather="mail"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-blue-800 mt-10 pt-6 text-center text-blue-200 text-sm">
+            <p>© 2025 Robo Flee Bird Project | All Rights Reserved</p>
+        </div>
+    </div>
+</footer>
+
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    'poppins': ['Poppins', 'sans-serif']
+                },
+                extend: {
+                    colors: {
+                        blue: {
+                            900: '#0c4a6e',
+                            800: '#075985',
+                            700: '#0369a1',
+                            600: '#0284c7',
+                            500: '#0ea5e9',
+                            400: '#38bdf8',
+                            300: '#7dd3fc',
+                            200: '#bae6fd',
+                            100: '#e0f2fe',
+                            50: '#f0f9ff',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
